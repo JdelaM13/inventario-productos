@@ -1,0 +1,16 @@
+{
+  "name": "api-integrador-inventario-jm",
+  "version": "1.0.0",
+  "description": "API para inventario de productos con CRUD y endpoint de negocio",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.17.1"
+  }
+}
